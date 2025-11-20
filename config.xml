@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PasswordGeneratorConfig>
+  <Branding>
+    <Name>ALKERNEL64</Name>
+    <Tagline>Ultra-Secure Password Generator</Tagline>
+    <PrimaryColor>#9333EA</PrimaryColor>
+    <SecondaryColor>#EC4899</SecondaryColor>
+    <AccentColor>#7C3AED</AccentColor>
+  </Branding>
+  
+  <Security>
+    <MinLength>20</MinLength>
+    <MaxLength>128</MaxLength>
+    <DefaultLength>20</DefaultLength>
+    <UseUppercase>true</UseUppercase>
+    <UseLowercase>true</UseLowercase>
+    <UseNumbers>true</UseNumbers>
+    <UseSpecialChars>true</UseSpecialChars>
+    <ExcludeSimilar>true</ExcludeSimilar>
+    <ExcludeAmbiguous>true</ExcludeAmbiguous>
+    <CryptographicallySecure>true</CryptographicallySecure>
+  </Security>
+  
+  <Features>
+    <Feature>🔐 20+ Character Passwords</Feature>
+    <Feature>🛡️ Cryptographically Secure</Feature>
+    <Feature>⚡ Instant Generation</Feature>
+    <Feature>📋 One-Click Copy</Feature>
+    <Feature>✅ Website Compatible</Feature>
+    <Feature>🎯 Unbreakable Security</Feature>
+  </Features>
+  
+  <PasswordRules>
+    <Rule>Minimum 20 characters for maximum security</Rule>
+    <Rule>Uses cryptographically secure random number generator</Rule>
+    <Rule>Excludes similar and ambiguous characters</Rule>
+    <Rule>Compatible with all major websites and services</Rule>
+    <Rule>No patterns or predictable sequences</Rule>
+  </PasswordRules>
+  
+  <UI>
+    <Theme>dark</Theme>
+    <ShowStrengthIndicator>true</ShowStrengthIndicator>
+    <ShowEntropy>true</ShowEntropy>
+    <AnimationSpeed>300</AnimationSpeed>
+  </UI>
+</PasswordGeneratorConfig>
+
